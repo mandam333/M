@@ -1,0 +1,20 @@
+node_modules/
+dist/
+.vite/
+*.local
+.DS_Store
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/app/src/main/assets/public/
+android/app/src/main/res/font/
+*.keystore
+*.jks
+
+# Logs
+npm-debug.log*
+yarn-error.log*
